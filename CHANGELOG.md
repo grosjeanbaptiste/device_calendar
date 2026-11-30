@@ -2,6 +2,11 @@
 
 <!-- To benefit from the current changelog reader in CI/CD, please follow the changelog format from [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). -->
 
+## Acteble fork (4.3.3 + patches)
+
+- Swift Package Manager support on iOS (upstream PR #618). The iOS plugin class is now the Swift `SwiftDeviceCalendarPlugin`. The minimum iOS version is 12.0.
+- `timezone: ^0.11.2` (upstream issues #586 and #599, PR #604). The plugin does not use `Location.offset`, the only API that changed between timezone 0.9 and 0.11.
+
 ## [4.3.3](https://github.com/builttoroam/device_calendar/releases/tag/4.3.3)
 
 - Fixed an [issue](https://github.com/builttoroam/device_calendar/issues/490) that prevented the plugin from being used with iOS 17+
